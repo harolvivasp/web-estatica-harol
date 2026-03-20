@@ -1,0 +1,35 @@
+:root {
+    --fondo: #ffffff;
+    --texto: #333333;
+    --primario: #2e7d32;
+}
+
+body {
+    font-family: sans-serif;
+    background-color: var(--fondo);
+    color: var(--texto);
+    transition: 0.3s;
+    margin: 0;
+    text-align: center;
+}
+
+header {
+    background: var(--primario);
+    padding: 1rem;
+    color: white;
+}
+
+nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+#hero { padding: 50px 20px; }
+
+/* Clase que aplicaremos con JS */
+.dark-mode {
+    --fondo: #1a1a1a;
+    --texto: #f4f4f4;
+    --primario: #1b5e20;
+}
